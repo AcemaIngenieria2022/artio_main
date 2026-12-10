@@ -1,0 +1,113 @@
+.seccion {
+  background: var(--ar-fondo-banda);
+  padding-block: calc(85px * var(--e)) calc(64px * var(--e));
+}
+
+.interior {
+  max-width: var(--ancho-diseno);
+  margin-inline: auto;
+  padding-inline: calc(156px * var(--e)) calc(106px * var(--e));
+  display: flex;
+  align-items: flex-start;
+  gap: calc(122px * var(--e));
+}
+
+.destacado {
+  position: relative;
+  flex: none;
+  width: calc(541px * var(--e));
+  height: calc(523px * var(--e));
+  margin-top: calc(12px * var(--e));
+  display: grid;
+  place-items: center;
+}
+
+.tronco {
+  object-fit: contain;
+}
+
+.destacadoTexto {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: calc(14px * var(--e));
+  text-align: center;
+}
+
+.titulo {
+  font-size: calc(52px * var(--e));
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+  color: var(--ar-crema);
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+
+.tarjetas {
+  list-style: none;
+  display: flex;
+  gap: calc(80px * var(--e));
+}
+
+.tarjeta {
+  width: calc(361px * var(--e));
+}
+
+.foto {
+  position: relative;
+  height: calc(452px * var(--e));
+  border-radius: calc(24px * var(--e));
+  overflow: hidden;
+  background: var(--ar-fondo);
+}
+
+.foto img {
+  object-fit: cover;
+}
+
+.parrafo {
+  margin-top: calc(16px * var(--e));
+  font-size: calc(24px * var(--e));
+  line-height: 1.5;
+  color: var(--ar-texto-suave);
+}
+
+@media (max-width: 900px) {
+  .seccion {
+    padding: 48px 20px;
+  }
+  .interior {
+    flex-direction: column;
+    align-items: center;
+    padding-inline: 0;
+    gap: 32px;
+  }
+  .destacado {
+    width: 100%;
+    max-width: 360px;
+    height: auto;
+    aspect-ratio: 541 / 523;
+    margin-top: 0;
+  }
+  .titulo {
+    font-size: clamp(24px, 6.5vw, 32px);
+  }
+  .tarjetas {
+    flex-direction: column;
+    gap: 32px;
+    width: 100%;
+    max-width: 420px;
+  }
+  .tarjeta {
+    width: 100%;
+  }
+  .foto {
+    height: auto;
+    aspect-ratio: 361 / 452;
+    border-radius: 16px;
+  }
+  .parrafo {
+    font-size: 16px;
+  }
+}

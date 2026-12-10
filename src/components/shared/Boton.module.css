@@ -1,0 +1,53 @@
+.boton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(14px * var(--e));
+  min-width: calc(258px * var(--e));
+  height: calc(50px * var(--e));
+  padding-inline: calc(32px * var(--e));
+  border-radius: 999px;
+  background: var(--ar-madera);
+  color: var(--ar-crema);
+  font-size: calc(24px * var(--e));
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.boton:hover,
+.boton:focus-visible {
+  background: var(--ar-cafe-oscuro);
+  transform: translateY(-2px);
+}
+
+.grande {
+  min-width: calc(385px * var(--e));
+  height: calc(88px * var(--e));
+  padding-inline: calc(28px * var(--e));
+  font-size: calc(24px * var(--e));
+}
+
+.icono {
+  width: calc(28px * var(--e));
+  height: calc(28px * var(--e));
+  object-fit: contain;
+}
+
+@media (max-width: 900px) {
+  .boton {
+    min-width: 0;
+    height: 48px;
+    padding-inline: 24px;
+    font-size: 16px;
+    gap: 10px;
+  }
+  .grande {
+    width: 100%;
+    height: 56px;
+  }
+  .icono {
+    width: 22px;
+    height: 22px;
+  }
+}
