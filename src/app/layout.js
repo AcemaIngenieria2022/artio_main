@@ -1,11 +1,11 @@
 import "./globals.css";
-import { Montserrat } from "next/font/google";
+import { Noto_Serif } from "next/font/google";
 
-// PENDIENTE: confirmar la fuente del Figma.
-const montserrat = Montserrat({
+// PENDIENTE: confirmar la fuente exacta del Figma (por ahora Noto Serif, la más parecida).
+const serif = Noto_Serif({
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700", "800"],
-  variable: "--font-montserrat",
+  weight: ["400", "500", "600", "700"],
+  variable: "--font-serif",
   display: "swap",
 });
 
@@ -20,7 +20,7 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="es" className={montserrat.variable}>
+    <html lang="es" className={serif.variable}>
       <body>{children}</body>
     </html>
   );

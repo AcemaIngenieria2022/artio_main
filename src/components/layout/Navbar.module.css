@@ -3,11 +3,12 @@
   top: 0;
   z-index: 50;
   height: var(--alto-barra);
-  background-color: var(--ar-cafe-oscuro);
-  background-image: url("/imagenes/figma/madera.png");
+  background-color: #e6e0d0;
+  background-image: url("/imagenes/figma/madera.jpg");
   background-size: cover;
   background-position: center;
-  color: var(--ar-crema);
+  color: #000;
+  box-shadow: var(--ar-sombra);
 }
 
 .interior {
@@ -32,15 +33,17 @@
 }
 
 .menu a {
-  font-size: calc(32px * var(--e));
-  font-weight: 500;
+  font-size: calc(30px * var(--e));
+  font-weight: 600;
   white-space: nowrap;
   transition: color 0.2s ease;
 }
 
 .menu a:hover,
 .menu a:focus-visible {
-  color: var(--ar-madera-clara);
+  color: var(--ar-cafe-medio);
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
 }
 
 .hamburguesa {
@@ -72,7 +75,7 @@
   .hamburguesa span {
     display: block;
     height: 2px;
-    background: var(--ar-crema);
+    background: var(--ar-cafe-oscuro);
     border-radius: 2px;
   }
 
@@ -81,7 +84,8 @@
     top: 100%;
     left: 0;
     right: 0;
-    background: var(--ar-cafe-oscuro);
+    background: #e6e0d0 url("/imagenes/figma/madera.jpg") center / cover;
+    box-shadow: var(--ar-sombra);
     display: none;
   }
 
@@ -99,6 +103,6 @@
     display: block;
     padding: 14px 0;
     font-size: 18px;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    border-bottom: 1px solid rgba(41, 26, 16, 0.15);
   }
 }

@@ -29,10 +29,10 @@ export default function Proyectos() {
           {total > 1 && (
             <>
               <button type="button" className={`${styles.flecha} ${styles.izquierda}`} onClick={() => mover(-1)} aria-label="Foto anterior">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 2L7 12l9 10" /></svg>
               </button>
               <button type="button" className={`${styles.flecha} ${styles.derecha}`} onClick={() => mover(1)} aria-label="Foto siguiente">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 2l9 10-9 10" /></svg>
               </button>
               <p className="sr-only" aria-live="polite">{`Foto ${activa + 1} de ${total}`}</p>
             </>

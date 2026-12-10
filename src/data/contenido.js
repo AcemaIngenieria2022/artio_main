@@ -29,11 +29,11 @@ export const proyectos = {
   id: "sobre-nosotros",
   titulo: "Proyectos en madera",
   texto: LOREM_LARGO,
-  // Fotos del carrusel. PENDIENTE: fotos reales de proyectos.
+  // Fotos del carrusel. PENDIENTE: fotos reales de proyectos (hoy repite las del Figma).
   fotos: [
-    { src: `${IMG}/proyecto-1.png`, alt: "Proyecto en madera de Artio" },
-    { src: `${IMG}/proyecto-1.png`, alt: "Proyecto en madera de Artio" },
-    { src: `${IMG}/proyecto-1.png`, alt: "Proyecto en madera de Artio" },
+    { src: `${IMG}/proyecto-1.jpg`, alt: "Ebanista trabajando en el taller de Artio" },
+    { src: `${IMG}/servicio-1.jpg`, alt: "Muebles en madera en proceso en el taller" },
+    { src: `${IMG}/servicio-2.jpg`, alt: "Acabado con pistola de laca sobre una mesa de madera" },
   ],
 };
 
@@ -43,8 +43,8 @@ export const servicios = {
   boton: { texto: "Conocer más", href: "/#contacto" },
   imagenFondo: { src: `${IMG}/tronco.png`, alt: "" },
   tarjetas: [
-    { imagen: { src: `${IMG}/servicio-1.png`, alt: "Servicio de ebanistería" }, texto: LOREM_CORTO },
-    { imagen: { src: `${IMG}/servicio-2.png`, alt: "Servicio de ebanistería" }, texto: LOREM_CORTO },
+    { imagen: { src: `${IMG}/servicio-1.jpg`, alt: "Servicio de ebanistería" }, texto: LOREM_CORTO },
+    { imagen: { src: `${IMG}/servicio-2.jpg`, alt: "Servicio de ebanistería" }, texto: LOREM_CORTO },
   ],
 };
 
@@ -52,7 +52,7 @@ export const clientes = {
   id: "clientes",
   titulo: "Clientes Comerciales",
   texto: LOREM_CORTO,
-  imagen: { src: `${IMG}/clientes.png`, alt: "Proyecto para clientes comerciales" },
+  imagen: { src: `${IMG}/clientes.png`, alt: "Logo de Valdora Construcciones, cliente de Artio" },
 };
 
 export const contacto = {
@@ -66,7 +66,7 @@ export const contacto = {
     correo: { texto: "Escríbenos por Email", icono: `${IMG}/icono-correo.png` },
   },
   info: [
-    { titulo: "Horarios de atención", texto: "Lunes a Sábado 09:00 am - 06:00 pm" },
+    { titulo: "Horarios de atención", texto: "Lunes a Sábado\n09:00 am - 06:00 pm" },
     {
       titulo: "Ubicación y despacho",
       texto: "Atención virtual y envíos nacionales directos desde nuestro taller de ebanistería en Colombia.",
@@ -75,9 +75,6 @@ export const contacto = {
   imagenDecorativa: { src: `${IMG}/tronco-contacto.png`, alt: "" },
 };
 
-export const pie = {
-  texto: `© ${new Date().getFullYear()} Artio Ebanistería. Todos los derechos reservados.`,
-};
 
 export const enlaces = {
   whatsapp: `https://wa.me/${empresa.whatsapp}?text=${encodeURIComponent(empresa.whatsappMensaje)}`,

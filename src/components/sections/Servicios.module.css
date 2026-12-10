@@ -1,5 +1,6 @@
 .seccion {
-  background: var(--ar-fondo-banda);
+  background: var(--ar-cafe-oscuro);
+  color: var(--ar-crema);
   padding-block: calc(85px * var(--e)) calc(64px * var(--e));
 }
 
@@ -36,12 +37,11 @@
 }
 
 .titulo {
-  font-size: calc(52px * var(--e));
-  font-weight: 700;
+  font-size: calc(54px * var(--e));
+  font-weight: 600;
   line-height: 1.2;
   text-transform: uppercase;
-  color: var(--ar-crema);
-  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+  white-space: nowrap;
 }
 
 .tarjetas {
@@ -57,9 +57,8 @@
 .foto {
   position: relative;
   height: calc(452px * var(--e));
-  border-radius: calc(24px * var(--e));
   overflow: hidden;
-  background: var(--ar-fondo);
+  background: var(--ar-cafe-medio);
 }
 
 .foto img {
@@ -68,9 +67,9 @@
 
 .parrafo {
   margin-top: calc(16px * var(--e));
-  font-size: calc(24px * var(--e));
+  font-size: calc(22px * var(--e));
+  font-weight: 600;
   line-height: 1.5;
-  color: var(--ar-texto-suave);
 }
 
 @media (max-width: 900px) {
@@ -92,6 +91,7 @@
   }
   .titulo {
     font-size: clamp(24px, 6.5vw, 32px);
+    white-space: normal;
   }
   .tarjetas {
     flex-direction: column;
@@ -105,7 +105,6 @@
   .foto {
     height: auto;
     aspect-ratio: 361 / 452;
-    border-radius: 16px;
   }
   .parrafo {
     font-size: 16px;

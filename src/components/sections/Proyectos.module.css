@@ -16,9 +16,9 @@
   flex: none;
   width: calc(598px * var(--e));
   height: calc(748px * var(--e));
-  border-radius: calc(32px * var(--e));
   overflow: hidden;
-  background: var(--ar-fondo-banda);
+  background: var(--ar-cafe-medio);
+  box-shadow: var(--ar-sombra);
 }
 
 .foto {
@@ -33,55 +33,56 @@
 
 .flecha {
   position: absolute;
-  top: 50%;
+  top: calc(350 / 748 * 100%);
   transform: translateY(-50%);
   width: calc(56px * var(--e));
   height: calc(56px * var(--e));
   display: grid;
   place-items: center;
   border: 0;
-  border-radius: 50%;
-  background: rgba(252, 251, 249, 0.85);
-  color: var(--ar-cafe-oscuro);
+  background: none;
+  color: #fff;
   cursor: pointer;
-  transition: background-color 0.2s ease;
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.5));
+  transition: transform 0.2s ease;
 }
 
 .flecha:hover,
 .flecha:focus-visible {
-  background: var(--ar-crema);
+  transform: translateY(-50%) scale(1.15);
 }
 
 .flecha svg {
-  width: 60%;
-  height: 60%;
+  width: 70%;
+  height: 90%;
   fill: none;
   stroke: currentColor;
-  stroke-width: 2.5;
+  stroke-width: 1.6;
   stroke-linecap: round;
   stroke-linejoin: round;
 }
 
-.izquierda { left: calc(20px * var(--e)); }
-.derecha { right: calc(20px * var(--e)); }
+.izquierda { left: calc(9px * var(--e)); }
+.derecha { right: calc(9px * var(--e)); }
 
 .texto {
   max-width: calc(814px * var(--e));
 }
 
 .titulo {
-  font-size: calc(58px * var(--e));
-  font-weight: 700;
+  font-size: calc(54px * var(--e));
+  font-weight: 600;
   line-height: 1.2;
   text-transform: uppercase;
-  color: var(--ar-cafe-oscuro);
-  margin-bottom: calc(16px * var(--e));
+  color: var(--ar-texto);
+  margin-bottom: calc(20px * var(--e));
 }
 
 .parrafo {
-  font-size: calc(26px * var(--e));
+  font-size: calc(22px * var(--e));
+  font-weight: 600;
   line-height: 1.5;
-  color: var(--ar-texto-suave);
+  color: var(--ar-texto);
 }
 
 @media (max-width: 900px) {
@@ -98,7 +99,6 @@
     max-width: 420px;
     height: auto;
     aspect-ratio: 598 / 748;
-    border-radius: 20px;
   }
   .flecha {
     width: 40px;

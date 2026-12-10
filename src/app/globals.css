@@ -1,13 +1,12 @@
-/* Colores de Artio. PENDIENTE: confirmar con el Figma (los valores actuales son provisionales). */
+/* Colores de Artio, tomados del Figma. */
 :root {
-  --ar-fondo: #f6efe6;
-  --ar-fondo-banda: #e9dccb;
-  --ar-cafe-oscuro: #2c1e14;
-  --ar-madera: #8b5a2b;
-  --ar-madera-clara: #b9875a;
-  --ar-crema: #fcfbf9;
-  --ar-texto: #3a2a1e;
-  --ar-texto-suave: #5c4a3b;
+  --ar-fondo: #fcfcec;
+  --ar-crema: #fcfcec;
+  --ar-crema-hover: #ece6d2;
+  --ar-cafe-oscuro: #291a10;
+  --ar-cafe-medio: #3d2819;
+  --ar-texto: #291a10;
+  --ar-sombra: 0 calc(8px * var(--e)) calc(14px * var(--e)) rgba(0, 0, 0, 0.25);
 
   /* Escala: el Figma mide 1728 px de ancho. Cada medida de escritorio es calc(Npx * var(--e)). */
   --e: 0.62;
@@ -53,7 +52,7 @@ body {
 body {
   background-color: var(--ar-fondo);
   color: var(--ar-texto);
-  font-family: var(--font-montserrat), sans-serif;
+  font-family: var(--font-serif), Georgia, serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }

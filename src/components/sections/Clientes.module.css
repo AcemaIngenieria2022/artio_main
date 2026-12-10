@@ -16,13 +16,10 @@
   flex: none;
   width: calc(556px * var(--e));
   height: calc(377px * var(--e));
-  border-radius: calc(24px * var(--e));
-  overflow: hidden;
-  background: var(--ar-fondo-banda);
 }
 
 .foto img {
-  object-fit: cover;
+  object-fit: contain;
 }
 
 .texto {
@@ -31,17 +28,18 @@
 }
 
 .titulo {
-  font-size: calc(58px * var(--e));
-  font-weight: 700;
+  font-size: calc(54px * var(--e));
+  font-weight: 500;
   line-height: 1.2;
-  color: var(--ar-cafe-oscuro);
-  margin-bottom: calc(16px * var(--e));
+  color: var(--ar-texto);
+  margin-bottom: calc(20px * var(--e));
 }
 
 .parrafo {
-  font-size: calc(26px * var(--e));
+  font-size: calc(22px * var(--e));
+  font-weight: 600;
   line-height: 1.5;
-  color: var(--ar-texto-suave);
+  color: var(--ar-texto);
 }
 
 @media (max-width: 900px) {
@@ -59,7 +57,6 @@
     max-width: 420px;
     height: auto;
     aspect-ratio: 556 / 377;
-    border-radius: 16px;
   }
   .texto {
     padding-top: 0;
