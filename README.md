@@ -75,6 +75,12 @@ public/
 
 Cada medida del Figma se escribe como `calc(Npx * var(--e))`, donde N es la medida en el diseño. `--e` vale 0.62 por defecto, 0.7 desde 1440 px, 0.8 desde 1800 px y 1 en celular (≤ 900 px). Así el sitio conserva las proporciones del diseño en portátil y monitor sin verse "con zoom".
 
+## Documentación
+
+- `ARQUITECTURA.md`: reglas de trabajo, medidas y lecciones.
+- `CLAUDE.md`: instrucciones para el asistente de IA.
+- Manual técnico, manual de usuario y contexto técnico: carpeta "DOCUMENTACIÓN WEB ARTIO" (fuera del repositorio).
+
 ## Publicar
 
 ```
